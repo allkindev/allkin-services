@@ -1,14 +1,8 @@
 # Allkin Services
 
-Ready-made services for [Allkin](https://allk.in).
+**This repository has moved.** The ready-made services for [Allkin](https://allk.in) now live in the
+**[Allkin Hub](https://github.com/allkindev/allkin-hub)**, together with everything else Allkin
+offers: agents, integrations, competences and services.
 
-A service connects your agents to something outside Allkin — a website, an application, an
-online account — so they can use it for you.
-
-## Using one
-
-In Allkin, open the **Services** page and press **Add a service**: the ones offered here are in
-the list. Connect it with your own account, then give it to the agents that need it, from their
-page.
-
-An agent uses only the services you gave it.
+This copy is kept, read-only, for the installations of Allkin that have not been updated yet.
+Nothing is published here any more.
